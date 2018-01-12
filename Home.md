@@ -5,6 +5,7 @@ precleaning　cleaning　CRFreview  final
 2) 1)で作成したフォルダ内に以下の2つのフォルダを作成する
 rawdata
 output
+input（sheet_name.csv, CTCAEv4.0.csv)
 3) rawdataの中にダウンロードしたCSV（OKBのものを除く）をコピー
 ### 逸脱シートのもととなるシートの出力
 4) ALL-B12-chemical-deviation.R　を実行
